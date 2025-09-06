@@ -1,0 +1,46 @@
+#community-sidebar {
+  font-family: Arial, sans-serif;
+}
+
+#sidebar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 10px;
+  margin-bottom: 10px;
+}
+
+#close-sidebar {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+#comments-list {
+  max-height: 70%;
+  overflow-y: auto;
+  margin-bottom: 10px;
+}
+
+#comments-list div {
+  margin-bottom: 10px;
+  padding: 5px;
+  background: white;
+  border-radius: 5px;
+}
+
+#add-comment-btn {
+  width: 100%;
+  padding: 10px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#add-comment-btn:hover {
+  background: #0056b3;
+}
